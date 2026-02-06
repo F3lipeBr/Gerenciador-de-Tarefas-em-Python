@@ -47,9 +47,13 @@ Conceitos utilizados:
 
 Estrutura do projeto:
 
-main.py # Interface do programa e menu
-lista.py # Classe Lista
-README.md
+>Interface do programa e menu:
+main.py
+ 
+>Classe Lista:
+lista.py
+
+>README.md
 
 
 Autor:
